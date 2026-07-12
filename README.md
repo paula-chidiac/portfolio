@@ -10,9 +10,9 @@
 - Coleção de scripts de exploração e análise de dados com foco em métricas de clientes, produtos e vendas. Contempla, também, a geração de relatórios para áreas de cliente e produto.
 - [Repositório] (https://github.com/paula-chidiac/sql-analytics)
 
-### Projeto 3
-- Descrição
-- Links
+### Olist Business Analytics
+- EM CONSTRUÇÃO
+- [Links](https://github.com/paula-chidiac/olist-business-analytics)
 
-#### Quer ver o lado B do meu portfólio?
-Aqui eu também mantenho o histórico do meu portfólio como repórter e redatora. Clica aqui pra espiar.
+##### Quer ver o lado B do meu portfólio?
+Aqui eu também mantenho o histórico do meu portfólio como repórter e redatora. Clica [aqui] pra espiar.
