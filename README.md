@@ -8,7 +8,7 @@
 
 ### SQL Analytics
 - Coleção de scripts de exploração e análise de dados com foco em métricas de clientes, produtos e vendas. Contempla, também, a geração de relatórios para áreas de cliente e produto.
-- [Repositório] (https://github.com/paula-chidiac/sql-analytics)
+- [Repositório](https://github.com/paula-chidiac/sql-analytics)
 
 ### Olist Business Analytics
 - EM CONSTRUÇÃO
